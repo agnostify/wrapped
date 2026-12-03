@@ -1,0 +1,96 @@
+{
+  "year": 2026,
+  "size": "portrait",
+  "credit": true,
+  "company": {
+    "name": "Brightside Coffee",
+    "website": "brightside.example",
+    "logo": "",
+    "logoBackground": "",
+    "mark": ""
+  },
+  "theme": {
+    "fonts": { "display": "Hanken Grotesk", "mono": "Geist Mono" },
+    "text": { "dark": "espresso", "light": "foam" },
+    "colors": {
+      "espresso": "#2b1d16",
+      "foam": "#fffaf3",
+      "caramel": "#d9944a",
+      "mint": "#8fd3b6",
+      "berry": "#e0567a",
+      "sky": "#7fb4e8"
+    }
+  },
+  "slides": [
+    {
+      "background": "espresso",
+      "glow": ["berry", "caramel"],
+      "tag": "2026",
+      "eyebrow": "Year in review",
+      "title": "Brightside Wrapped.",
+      "big": true,
+      "body": "Our year, rounded up honestly. Swipe through it."
+    },
+    {
+      "background": "caramel",
+      "tag": "Top genre",
+      "eyebrow": "Your top genre of 2026",
+      "title": "\"Can I get that iced?\"",
+      "body": "Even in January. Especially in January. We stopped asking questions."
+    },
+    {
+      "background": "mint",
+      "tag": "Personality",
+      "eyebrow": "Your personality type",
+      "title": "The 6am regulars.",
+      "body": "Same order, same seat, same nod. You know who you are, and we have your cup ready before you reach the counter."
+    },
+    {
+      "background": "berry",
+      "tag": "On repeat",
+      "eyebrow": "New release you had on repeat",
+      "title": "The maple oat latte.",
+      "body": "Launched in March as a seasonal special. It is now December. It is still on the menu.",
+      "pill": "Order ahead in the app"
+    },
+    {
+      "background": "foam",
+      "tag": "By the numbers",
+      "eyebrow": "Our year in cups",
+      "title": "Where the coffee went.",
+      "tiles": [
+        { "label": "48k cups", "color": "espresso" },
+        { "label": "3 shops", "color": "caramel" },
+        { "label": "1 new oven", "color": "sky" }
+      ],
+      "body": "Numbers rounded, but only a little."
+    },
+    {
+      "background": "espresso",
+      "glow": ["sky"],
+      "tag": "Skipped",
+      "eyebrow": "Most skipped track",
+      "title": "\"Decaf, please.\"",
+      "body": "We make it. Nobody orders it. It's there for you anyway."
+    },
+    {
+      "background": "foam",
+      "tag": "Top 3",
+      "eyebrow": "What we actually believe",
+      "items": [
+        { "title": "Good coffee shouldn't be fussy", "note": "No lectures about tasting notes. Unless you ask." },
+        { "title": "Know your regulars", "note": "Names, orders, and how their dog is doing." },
+        { "title": "The pastry case is not optional", "note": "It's part of the experience." }
+      ]
+    },
+    {
+      "background": "sky",
+      "glow": ["berry"],
+      "tag": "2027",
+      "eyebrow": "Coming in 2027",
+      "title": "A fourth shop. Same people.",
+      "body": "Thanks for a great year. See you tomorrow morning.",
+      "pill": "brightside.example"
+    }
+  ]
+}

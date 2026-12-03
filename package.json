@@ -1,0 +1,36 @@
+{
+  "name": "agnostify-wrapped",
+  "version": "0.1.0",
+  "description": "Make a Spotify Wrapped style year-in-review carousel for your company. Edit one file, run one command, get post-ready slides.",
+  "type": "module",
+  "bin": {
+    "agnostify-wrapped": "bin/wrapped.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "starter",
+    "prompts"
+  ],
+  "scripts": {
+    "init": "node bin/wrapped.js init",
+    "build": "node bin/wrapped.js build",
+    "example": "node bin/wrapped.js build examples/agnostify/wrapped.json --out examples/agnostify/out",
+    "test": "node --test"
+  },
+  "keywords": [
+    "wrapped",
+    "year-in-review",
+    "carousel",
+    "instagram",
+    "social-media",
+    "marketing"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "puppeteer": "25.18.1"
+  }
+}

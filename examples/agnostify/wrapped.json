@@ -1,0 +1,99 @@
+{
+  "year": 2026,
+  "size": "portrait",
+  "credit": true,
+  "company": {
+    "name": "Agnostify",
+    "website": "agnostify.com",
+    "logo": "agnostify-wordmark.png",
+    "logoBackground": "paper",
+    "mark": "agnostify-mark.png"
+  },
+  "theme": {
+    "fonts": { "display": "Hanken Grotesk", "mono": "Geist Mono" },
+    "text": { "dark": "ink", "light": "paper" },
+    "colors": {
+      "ink": "#20242b",
+      "paper": "#ffffff",
+      "copper": "#b78451",
+      "blue": "#519fd2",
+      "deep": "#28658f",
+      "pink": "#f0619c",
+      "lilac": "#b7a4f0"
+    }
+  },
+  "slides": [
+    {
+      "background": "ink",
+      "glow": ["pink", "blue"],
+      "tag": "2026",
+      "eyebrow": "Year in review",
+      "title": "Agnostify Wrapped.",
+      "big": true,
+      "body": "Our year in AI, rounded up honestly. Swipe through it."
+    },
+    {
+      "background": "blue",
+      "tag": "Top genre",
+      "eyebrow": "Your top genre of 2026",
+      "title": "\"OK, but how do I actually use AI?\"",
+      "body": "Business owners keep asking us this. So we started building answers you can plug in, instead of another think piece."
+    },
+    {
+      "background": "copper",
+      "tag": "Personality",
+      "eyebrow": "Your personality type",
+      "title": "Two founders. A lot of AI.",
+      "body": "One of us builds the robots. The other one tells the robots their work isn't good enough yet. The robots are getting better."
+    },
+    {
+      "background": "pink",
+      "tag": "On repeat",
+      "eyebrow": "New release you had on repeat",
+      "title": "Context Pill.",
+      "body": "A daily feed of AI news where every claim gets checked first. \"Some guy on the internet said so\" is not a source.",
+      "pill": "contextpill.com"
+    },
+    {
+      "background": "lilac",
+      "tag": "New neighbors",
+      "eyebrow": "Biggest move of the year",
+      "title": "Our AI agents moved into a cube city.",
+      "tiles": [
+        { "label": "ads", "color": "ink" },
+        { "label": "ops", "color": "paper" },
+        { "label": "sales", "color": "copper" },
+        { "label": "you?", "color": "blue" }
+      ],
+      "body": "Each one is built to do one job for a business. None of them pay rent. We are working on that."
+    },
+    {
+      "background": "ink",
+      "glow": ["copper"],
+      "tag": "Skipped",
+      "eyebrow": "Most skipped track",
+      "title": "\"Just add a chatbot.\"",
+      "body": "Most businesses don't need another chatbot. They need the boring stuff off their plate, so that's what we build."
+    },
+    {
+      "background": "paper",
+      "tag": "Top 3",
+      "eyebrow": "What we actually believe",
+      "items": [
+        { "title": "AI should do real work", "note": "If it doesn't save you time or make you money, it's a toy." },
+        { "title": "Check everything twice", "note": "Then have a different AI check it a third time." },
+        { "title": "You shouldn't need to think about it", "note": "That part is our job." }
+      ]
+    },
+    {
+      "background": "deep",
+      "glow": ["pink"],
+      "mark": true,
+      "tag": "2027",
+      "eyebrow": "Coming in 2027",
+      "title": "More agents doing real work for real businesses.",
+      "body": "Want one working for yours? Pick a job off our menu.",
+      "pill": "agnostify.com/menu"
+    }
+  ]
+}
