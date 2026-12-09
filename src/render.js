@@ -114,7 +114,7 @@ const SLIDE_CSS = `
 .foot-row{display:flex;justify-content:space-between;align-items:center}
 .credit{font-size:22px;letter-spacing:.06em;opacity:.85}
 .glow{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5;pointer-events:none}
-.mark{width:24%;position:absolute;right:-3%;bottom:12%;opacity:.95;transform:rotate(-12deg);pointer-events:none}
+.mark{width:24%;position:absolute;right:4%;bottom:12%;opacity:.95;transform:rotate(-12deg);pointer-events:none}
 `;
 
 const PREVIEW_CSS = `
